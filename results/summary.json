@@ -1,0 +1,22 @@
+{
+  "model": "final_100ep_v2",
+  "images_processed": 66808,
+  "download_failed": 0,
+  "images_with_heads": 51645,
+  "boxes": {
+    "accept": 194910,
+    "review": 49680,
+    "reject": 28668
+  },
+  "head_labels": 244590,
+  "heads_per_labeled_image": 4.74,
+  "label_files": {
+    "train2017": 49594,
+    "val2017": 2051
+  },
+  "people_with_head_keypoints": 132858,
+  "of_which_got_a_head_box": 111104,
+  "head_keypoint_recall": 0.8363,
+  "review_precision_manual_100": 0.77,
+  "accept_precision_manual_100": 0.95
+}
